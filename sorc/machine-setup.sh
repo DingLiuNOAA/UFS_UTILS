@@ -47,6 +47,9 @@ elif [[ -d /scratch3 ]]; then
 elif [[ "$(hostname)" == "gaea6"* || "$(hostname)" =~ c6n[0-9]+ ]] && [[ -d /gpfs/f6 ]] ; then
     target=gaeac6
     source /opt/cray/pe/lmod/8.7.31/init/$__ms_shell
+elif [[ "$(hostname)" == "gaea7"* || "$(hostname)" =~ c7n[0-9]+ ]] && [[ -d /gpfs/f7 ]] ; then
+    target=gaeac7
+    source /sw/gaea-c7/lmod/9.4.3/init/bash
 elif [[ "$(hostname)" =~ "Orion" || "$(hostname)" =~ "orion" ]]; then
     target="orion"
     module purge

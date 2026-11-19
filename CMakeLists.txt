@@ -103,29 +103,29 @@ endif()
 # Find packages.
 find_package(NetCDF 4.3.3 REQUIRED C Fortran)
 find_package(MPI REQUIRED C Fortran)
-find_package(ESMF 8.0.0 REQUIRED)
+find_package(ESMF 8.8.0 REQUIRED)
 
 if(OPENMP)
   find_package(OpenMP REQUIRED COMPONENTS Fortran)
 endif()
 
 if(CHGRES_ALL)
-  find_package(sfcio 1.4.0 REQUIRED)
+  find_package(sfcio 1.4.2 REQUIRED)
 endif()
-find_package(w3emc 2.9.0 REQUIRED)
-find_package(bacio 2.4.0 REQUIRED)
+find_package(w3emc 2.12.0 REQUIRED)
+find_package(bacio 2.6.0 REQUIRED)
 if(CHGRES_ALL OR GBLEVENTS)
-  find_package(nemsio 2.5.0 REQUIRED)
-  find_package(sigio 2.3.0 REQUIRED)
+  find_package(nemsio 2.5.5 REQUIRED)
+  find_package(sigio 2.3.3 REQUIRED)
 endif()
-find_package(ip 3.3.3 REQUIRED)
+find_package(ip 5.3.1 REQUIRED)
 # TODO: Disable sp when using ip v5.0+.
 #       This requires an update to ccpp-physics and global_cycle's
 #       sfcsub.F module.
 #if(ip_VERSION LESS 5.0)
-  find_package(sp 2.3.3 REQUIRED)
+  find_package(sp 2.5.0 REQUIRED)
 #endif()
-find_package(g2 3.4.3 REQUIRED)
+find_package(g2 3.5.1 REQUIRED)
 
 # If doxygen documentation we enabled, build it. This must come before
 # adding the source code directories; the main documentation build

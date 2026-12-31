@@ -1,4 +1,4 @@
 [submodule "ccpp"]
   path = ccpp-physics
-  url = https://github.com/DingLiuNOAA/ccpp-physics.git
+  url = https://github.com/NOAA-PSL/ccpp-physics.git
   branch = sfs-beta4-c7
